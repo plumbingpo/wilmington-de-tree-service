@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wilmingtontreeguys.com/sitemap.xml
